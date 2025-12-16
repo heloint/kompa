@@ -283,9 +283,12 @@ Array of result objects:
 
 ## Citations / Acknowledgments
 
-### [Less is More: Parameter-Free Text Classification with Gzip; arXiv.2212.09410](https://doi.org/10.48550/arXiv.2212.09410)
+### Less is More: Parameter-Free Text Classification with Gzip; DOI: arXiv.2212.09410
+- https://doi.org/10.48550/arXiv.2212.09410
 
-### [Chuvochina M, Gerken J, Frentrup M, Sandikci Y, Goldmann R, Freese HM, Göker M, Sikorski J, Yarza P, Quast C, Peplies J, Glöckner FO, Reimer LC (2026) SILVA in 2026: a global core biodata resource for rRNA within the DSMZ digital diversity. Nucleic Acids Research, gkaf1247.] (https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkaf1247/8326456)
+### Chuvochina M, Gerken J, Frentrup M, Sandikci Y, Goldmann R, Freese HM, Göker M, Sikorski J, Yarza P, Quast C, Peplies J, Glöckner FO, Reimer LC (2026) SILVA in 2026: a global core biodata resource for rRNA within the DSMZ digital diversity. Nucleic Acids Research, gkaf1247.
+- https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkaf1247/8326456
 
-### [LZ4 - Extremely fast compression](https://github.com/lz4/lz4)
+### LZ4 - Extremely fast compression
+- https://github.com/lz4/lz4
 
